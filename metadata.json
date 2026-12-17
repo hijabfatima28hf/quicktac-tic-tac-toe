@@ -1,0 +1,6 @@
+{
+  "name": "QuickTac — Instant Tic Tac Toe",
+  "description": "Play instant Tic Tac Toe in under 5 seconds against AI, pass-and-play, online rooms, friend tournaments, and family-safe leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
